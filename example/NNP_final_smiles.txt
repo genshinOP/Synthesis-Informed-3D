@@ -1,0 +1,6 @@
+
+1_1
+[C@@H](C)([NH+]([Mn]12)CC3=[N+]2C(C%21=CC=C%22C(C=CC=C%22)=C%21)=C(C%31=CC=C%32C(C=CC=C%32)=C%31)N3)[13C]=[13C][P+]1(C%12=CC=CC=C%12)C%13=CC=CC=C%13                   NNP-1_1-1
+
+1_1
+[C@@H](C)([NH+]([Mn]12)CC3=[N+]2C(C%21=CC=C%22C(C=CC=C%22)=C%21)=C(C%31=CC=C%32C(C=CC=C%32)=C%31)N3)[13C]=[13C][P+]1(C%12=CC=CC=C%12)C%13=CC=CC=C%13                   NNP-1_1-1

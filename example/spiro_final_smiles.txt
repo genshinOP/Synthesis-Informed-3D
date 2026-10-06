@@ -1,0 +1,30 @@
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CCCC%21=[N+]2C=CC=C%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17    R-spiro_6atom_sp2N-1-102
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CCC%21=C([P+]2(C%22=CC=CC=C%22)C%23=CC=CC=C%23)C=CC=C%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17    R-spiro_6atom_sp3P-1-101
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CCCC%21=[N+]2C=CC=C%21)C4=CC=CC5=C4[C@@](CC6)(CC5)C7=C6C=CC=C17    S-spiro_6atom_sp2N-1-102
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1
+
+1
+[P@@+]1(C%11=CC(C(C)(C)C)=CC(C(C)(C)C)=C%11)(C%12=CC(C(C)(C)C)=CC(C(C)(C)C)=C%12)[Ir]2([H])([H])([H])[NH+](CC%21=CC=CC=[N+]2%21)C4=CC=CC5=C4[C@](CC6)(CC5)C7=C6C=CC=C17      R-spiro_4atom_sp2N-1-1

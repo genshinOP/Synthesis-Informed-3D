@@ -1,0 +1,6 @@
+
+1_1
+[C@H]1(C)[13C]=[13C][P+](C%12=CC=CC=C%12)(C%13=CC=CC=C%13)[Ir]23([H])([H])[N+]1([H])CC(=O)N2[C@@H](C(C)(C)C)C[OH+]3          f-phamidol-1_1-1-1
+
+1_1
+[C@H]1(C)[13C]=[13C][P+](C%12=CC=CC=C%12)(C%13=CC=CC=C%13)[Ir]23([H])([H])[N+]1([H])CC(=O)N2[C@@H](C(C)(C)C)C[OH+]3          f-phamidol-1_1-1-1

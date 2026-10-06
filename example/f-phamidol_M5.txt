@@ -1,0 +1,1 @@
+CC(O[C@@H](C)c1c(P(C2=CC=CC=C2)C3=CC=CC=C3)ccc1)=O 1_1
